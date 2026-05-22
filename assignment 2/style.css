@@ -1,0 +1,306 @@
+/* ---------- Body ---------- */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #eebaba, #23010f66);
+    color: rgb(241, 232, 232);
+    font-family: "DM Sans", sans-serif;
+ }
+  
+  
+  /* ---------- Layout ---------- */
+  
+  .layout {
+    display: flex;
+    min-height: 100vh;
+  }
+  
+  
+  /* ---------- Sidebar ---------- */
+  
+  .sidebar {
+    width: 20%;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  
+  
+  /* ---------- Library title text ---------- */
+  
+  .sidebar h2 {
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+    color: #281908;
+  }
+  
+  
+  /* ---------- Sidebar buttons ---------- */
+  
+  .sidebar button {
+    padding: 12px;
+    border: none;
+    border-radius: 24px;
+    margin-bottom: 12px;
+    background-color: #fee9c8;
+    color: #3a2412;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  
+  /* ---------- Sidebar button hover ---------- */
+  
+  .sidebar button:hover {
+    transform: scale(0.96);
+    background-color: #dbc2a5;
+  }
+  
+  
+  /* ---------- Main player ---------- */
+  
+  .main-player {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+  }
+  
+  
+  /* ---------- Vinyl record ---------- */
+  /*Incorperating the spin animation creates the illusion that the record is playing. 
+  This reinforces the idea of relaxtion/study music visually.*/ 
+  
+  .vinyl-record img {
+    width: 350px;
+    animation: spin 10s linear infinite;
+    animation-play-state: paused;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+  
+  /* ---------- Song information ---------- */
+  
+  .song-information {
+    text-align: center;
+  }
+  
+  .song-information h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .song-information p {
+    font-size: 1.1rem;
+    color: #ead8c2;
+  }
+  
+  
+  /* ---------- Right panel ---------- */
+  
+  .right-panel {
+    width: 20%;
+    padding: 30px;
+    
+  }
+  
+  
+  /* ---------- Timer box ---------- */
+  
+  .timer-box {
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+   .timer-controls button {
+       
+        width: fit-content;
+        height: auto;
+        padding: 12px 20px;
+        margin-bottom: 12px;
+        border: none;
+        border-radius: 24px;
+        background-color: #fee9c8;
+        color: #3a2412;
+        font-size: 0.9rem;
+        font-family: "DM Sans", sans-serif;
+        font-weight: 800;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+
+
+.timer-controls button:hover {
+    background-color: #dbc2a5;
+    transform: scale(0.96);
+
+    
+}
+
+  
+  /* ---------- Next up text ---------- */
+  
+  .next-up {
+    background-color: rgba(255,255,255,0.08);
+    padding: 20px;
+    border-radius: 20px;
+  }
+  
+  
+  /* ---------- Playlist ---------- */
+  
+  .playlist {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  
+  /* ---------- Playlist buttons ---------- */
+  
+  .playlist button {
+    border: none;
+    border-radius: 18px;
+    padding: 12px 18px;
+    background-color: #f4ece0;
+    color: #3a2412;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  
+  /* ---------- Playlist button hover ---------- */
+  
+  .playlist button:hover {
+    transform: scale(0.95);
+    background-color: #dbc2a5;
+  }
+  
+  
+  /* ---------- Controls ---------- */
+  
+  .controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+    width: 100%;
+}
+      
+
+  
+  
+  /* ---------- Player buttons ---------- */
+  
+  .controls button {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+    background-color: #f4ece0;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+  
+  
+  /* ---------- Player button hover ---------- */
+  
+  .controls button:hover {
+    transform: scale(0.92);
+    background-color: #d9c3a5;
+  }
+  
+  
+  /* ---------- Player icons ---------- */
+  
+  .controls img {
+    width: 24px;
+    height: 24px;
+  }
+  
+  
+  /* ---------- Progress bar ---------- */
+  
+  #progress-bar-container {
+    width: 300px;
+    height: 10px;
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  
+  
+  /* ---------- Progress bar fill ---------- */
+  
+  #progress-bar {
+    width: 0%;
+    height: 100%;
+    display: block;
+    background-color: #f0c9b0;
+    transition: width 0.4s ease;
+  }
+  
+  
+  /* ---------- Hidden video ---------- */
+  
+  .main-screen {
+    display: none;
+  }
+  
+  
+  /* ---------- links ---------- */
+  
+  a {
+    color: white;
+  }
+  
+  
+  /* ---------- Footer ---------- */
+  
+  footer {
+    text-align: center;
+    padding: 10px;
+  }
+
+  #timer-display {
+    font-size: 3rem;
+    font-weight: 300;
+    color: #ffffff;
+    margin-bottom: 14px;
+  }
+  .next-up h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #281908;
+    margin-bottom: 10px;
+  }
+  .timer-controls {
+    display: flex;
+    gap: 8px;
+  }
+   .timer-box h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #281908;
+    margin-bottom: 10px;
+   }
